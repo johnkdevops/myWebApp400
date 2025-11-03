@@ -5,6 +5,9 @@ builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
 
+// Safe: Log a message when the app starts
+Console.WriteLine("myWebApp has started successfully!");
+
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
 {
